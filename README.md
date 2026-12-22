@@ -1,6 +1,6 @@
 # IOUM-DCD — USB Microscope Capture & PCB Inspection Interface
 
-<img width="300" height="500" alt="image_56a6d5b4" src="https://github.com/user-attachments/assets/82753e58-ba16-4f84-a3a6-9dcdbc0dc3f9" />
+<img width="398" height="409" alt="image_56a6d5b4" src="https://github.com/user-attachments/assets/82753e58-ba16-4f84-a3a6-9dcdbc0dc3f9" />
 
 ![Java](https://shields.io)
 ![Platform](https://shields.io)
